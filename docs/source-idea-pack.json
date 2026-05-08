@@ -1,0 +1,38 @@
+{
+  "product": "home-status-notification-board",
+  "sourceRank": {
+    "rank": 48,
+    "tier": "P2",
+    "score": 56,
+    "domain": "IoT",
+    "ideaNo": 1,
+    "ideaName": "家庭内ステータス・通知・掲示板",
+    "repositoryName": "home-status-notification-board",
+    "publicTarget": "GitHub Release / 自宅LAN",
+    "priorityReason": "元100件下位候補。表示アプリだけなら軽いが、家庭内運用設計が必要。"
+  },
+  "initialRepositoryReadme": "not-found-at-start",
+  "exactCreatedIdeaPath": "D:\\AI\\IoT\\created_idea_001_home-status-notification-board",
+  "exactZipPath": "D:\\AI\\IoT\\created_idea_001_home-status-notification-board\\idea_001_home-status-notification-board.zip",
+  "exactCreatedIdeaPathExists": true,
+  "exactZipExists": true,
+  "fallbackSearchUsed": false,
+  "fallbackSearchResults": [],
+  "zipEntriesChecked": [
+    "metadata.json",
+    "START_PROMPT.md",
+    "README.md",
+    "01_REQUIREMENTS.md",
+    "03_DESIGN.md",
+    "04_IMPLEMENTATION_PLAN.md",
+    "05_TEST_PLAN.md",
+    "06_RELEASE_CHECKLIST.md",
+    "02_SPECIFICATION.md"
+  ],
+  "expectedZipEntriesPresent": true,
+  "metadataRepositoryName": "home-status-notification-board",
+  "metadataIdea": "家庭内ステータス・通知・掲示板",
+  "metadataMatchesRepository": true,
+  "markdownCopyPolicy": "Formal docs are regenerated in normal Japanese from NON_PICKUP row, metadata, and domain docs. ZIP markdown is checked but not copied verbatim.",
+  "mojibakePolicy": "Generated docs are checked by code point based scanner."
+}
