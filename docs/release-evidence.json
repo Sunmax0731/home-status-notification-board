@@ -1,42 +1,59 @@
 {
-    "product":  "home-status-notification-board",
-    "githubRepo":  "https://github.com/Sunmax0731/home-status-notification-board",
-    "tag":  "v0.1.0-alpha.1",
-    "releaseUrl":  "https://github.com/Sunmax0731/home-status-notification-board/releases/tag/v0.1.0-alpha.1",
-    "prereleaseVerified":  true,
-    "latestVerification":  "verified-not-latest",
-    "assets":  [
-                   "home-status-notification-board-docs.zip",
-                   "manual-test.md",
-                   "strict-manual-test-addendum.md"
-               ],
-    "assetCount":  3,
-    "manualTestStatus":  "not-run",
-    "validation":  {
-                       "npmTest":  "passed",
-                       "webSmoke":  "passed"
-                   },
-    "gitChecks":  {
-                      "mainOriginClean":  true,
-                      "aheadBehind":  "0 0",
-                      "localCodexBranches":  [
-
-                                             ],
-                      "remoteCodexBranches":  [
-
-                                              ]
-                  },
-    "releaseSequence":  "release-created-api-verified-evidence-updated-docs-zip-regenerated-tag-pushed-assets-reuploaded",
-    "apiChecks":  {
-                      "tagName":  "v0.1.0-alpha.1",
-                      "prerelease":  true,
-                      "latestIsThisRelease":  false,
-                      "latestStatus":  "latest-api-not-this-release",
-                      "assetCount":  3,
-                      "assetNames":  [
-                                         "home-status-notification-board-docs.zip",
-                                         "manual-test.md",
-                                         "strict-manual-test-addendum.md"
-                                     ]
-                  }
+  "product": "home-status-notification-board",
+  "githubRepo": "https://github.com/Sunmax0731/home-status-notification-board",
+  "tag": "v0.1.0-alpha.1",
+  "releaseUrl": "https://github.com/Sunmax0731/home-status-notification-board/releases/tag/v0.1.0-alpha.1",
+  "prereleaseVerified": true,
+  "latestVerification": "verified-not-latest",
+  "assets": [
+    "home-status-notification-board-docs.zip",
+    "manual-test.md",
+    "strict-manual-test-addendum.md"
+  ],
+  "assetCount": 3,
+  "manualTestStatus": "not-run",
+  "validation": {
+    "npmTest": "passed",
+    "webSmoke": "passed"
+  },
+  "gitChecks": {
+    "mainOriginClean": true,
+    "aheadBehind": "0 0",
+    "localCodexBranches": [],
+    "remoteCodexBranches": []
+  },
+  "releaseSequence": "release-created-api-verified-evidence-updated-docs-zip-regenerated-tag-pushed-assets-reuploaded",
+  "apiChecks": {
+    "tagName": "v0.1.0-alpha.1",
+    "prerelease": true,
+    "latestIsThisRelease": false,
+    "latestStatus": "latest-api-not-this-release",
+    "assetCount": 3,
+    "assetNames": [
+      "home-status-notification-board-docs.zip",
+      "manual-test.md",
+      "strict-manual-test-addendum.md"
+    ]
+  },
+  "repository": "Sunmax0731/home-status-notification-board",
+  "githubUrl": "https://github.com/Sunmax0731/home-status-notification-board",
+  "prerelease": true,
+  "latest": false,
+  "platformRuntimeGate": "dist/platform-runtime-gate-result.json",
+  "platformType": "iot-simulator-mock",
+  "manualTest": "not-run-by-codex",
+  "qcdsEvaluation": {
+    "Quality": "S-",
+    "Cost": "S-",
+    "Delivery": "S-",
+    "Satisfaction": "S-",
+    "capReason": "manual-test-not-run-by-codex"
+  },
+  "github": {
+    "repo": "Sunmax0731/home-status-notification-board",
+    "url": "https://github.com/Sunmax0731/home-status-notification-board",
+    "releaseUrl": "https://github.com/Sunmax0731/home-status-notification-board/releases/tag/v0.1.0-alpha.1",
+    "prerelease": true,
+    "latest": false
+  }
 }

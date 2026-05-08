@@ -1,0 +1,11 @@
+{
+  "product": "home-status-notification-board",
+  "title": "家庭内ステータス・通知・掲示板",
+  "domain": "IoT",
+  "ideaNo": 1,
+  "platformType": "iot-simulator-mock",
+  "expectedPublicTarget": "GitHub Release / 自宅LAN",
+  "browser": null,
+  "android": null,
+  "evidence": "dist/platform-runtime-gate-result.json"
+}
